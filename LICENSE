@@ -1,17 +1,15 @@
-# SAFE TALK
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
 
-### PROPRIETARY SOFTWARE LICENSE AGREEMENT
+Copyright © 2026 Safe Talk. All Rights Reserved.
 
-**Copyright © 2026 Safe Talk. All Rights Reserved.**
-
-**Software:** Safe Talk
-**License Type:** Proprietary / Closed-Source
-**Effective Date:** December 6, 2026
-**Version:** 1.0
+Software: Safe Talk
+License Type: Proprietary / Closed-Source
+Effective Date: December 6, 2026
+Version: 1.0
 
 
 
-### 1. INTRODUCTION
+1. INTRODUCTION
 
 This Proprietary Software License Agreement ("Agreement") governs the access to, installation, and use of the Safe Talk application, including its associated software, source code, object code, documentation, visual assets, branding, and related materials (collectively, the "Software").
 
@@ -19,7 +17,7 @@ By downloading, installing, accessing, or using the Software, you acknowledge th
 
 If you do not agree with these terms, you must not install, access, or use the Software.
 
-### 2. OWNERSHIP AND INTELLECTUAL PROPERTY
+2. OWNERSHIP AND INTELLECTUAL PROPERTY
 
 The Software and its original components are proprietary and protected by applicable copyright, intellectual property, and other relevant laws.
 
@@ -29,7 +27,7 @@ Nothing in this Agreement transfers ownership of the Software or grants any inte
 
 The Software's name, logos, visual identity, original designs, and associated branding are reserved to their respective rights holders.
 
-### 3. LIMITED RIGHT TO USE
+3. LIMITED RIGHT TO USE
 
 Subject to compliance with this Agreement, users are granted a limited, personal, non-exclusive, non-transferable, non-sublicensable, and revocable right to:
 
@@ -40,25 +38,25 @@ Subject to compliance with this Agreement, users are granted a limited, personal
 
 This permission does not constitute a transfer of ownership or grant access to proprietary source code.
 
-### 4. RESTRICTIONS AND PROHIBITED ACTIVITIES
+4. RESTRICTIONS AND PROHIBITED ACTIVITIES
 
 Unless expressly authorized in writing by the copyright holder, you may not:
 
-**4.1 Copying and Redistribution**
+4.1 Copying and Redistribution
 
 - Reproduce, republish, or redistribute the Software or substantial portions of it.
 - Upload or mirror official installation packages on unauthorized distribution platforms.
 - Distribute modified, repackaged, or unofficial versions.
 - Sell, rent, lease, sublicense, or commercially distribute the Software.
 
-**4.2 Modification and Derivative Works**
+4.2 Modification and Derivative Works
 
 - Modify, adapt, translate, or create derivative works based on the Software.
 - Remove, alter, or obscure copyright notices or proprietary notices.
 - Repackage the Software under another name or identity.
 - Claim authorship or ownership of the original Software.
 
-**4.3 Reverse Engineering**
+4.3 Reverse Engineering
 
 To the extent permitted by applicable law, you may not:
 
@@ -69,11 +67,11 @@ To the extent permitted by applicable law, you may not:
 
 Nothing in this section excludes rights that cannot lawfully be restricted under applicable law.
 
-**4.4 Unauthorized Commercial Use**
+4.4 Unauthorized Commercial Use
 
 You may not use the Software, its original components, branding, or associated materials to create, market, or distribute a competing commercial product without prior written authorization.
 
-### 5. SOURCE CODE AND REPOSITORY ACCESS
+5. SOURCE CODE AND REPOSITORY ACCESS
 
 Access to the project's source code, development files, internal documentation, build configurations, or repositories does not automatically grant permission to use, copy, modify, or redistribute those materials.
 
@@ -81,7 +79,7 @@ Unless expressly authorized in a separate written agreement, all source code rem
 
 Public visibility of a repository, if applicable, does not constitute an open-source license or permission to reuse its contents.
 
-### 6. THIRD-PARTY SOFTWARE AND COMPONENTS
+6. THIRD-PARTY SOFTWARE AND COMPONENTS
 
 Safe Talk may incorporate third-party libraries, frameworks, tools, or other components.
 
@@ -91,7 +89,7 @@ This Agreement does not replace, override, or restrict rights granted by applica
 
 Where third-party components permit independent redistribution or modification, those permissions remain governed by their respective licenses.
 
-### 7. PRIVACY AND SECURITY DISCLAIMER
+7. PRIVACY AND SECURITY DISCLAIMER
 
 Safe Talk is designed with privacy and encrypted communication as important development objectives.
 
@@ -104,7 +102,7 @@ However:
 
 The Software is not represented as independently security-audited unless a specific audit is published and verified.
 
-### 8. DISCLAIMER OF WARRANTIES
+8. DISCLAIMER OF WARRANTIES
 
 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
 
@@ -112,13 +110,13 @@ THE COPYRIGHT HOLDER DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTO
 
 No guarantee is made that the Software will operate without interruption, errors, vulnerabilities, or compatibility issues.
 
-### 9. LIMITATION OF LIABILITY
+9. LIMITATION OF LIABILITY
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, INCLUDING LOSS OF DATA, PROFITS, BUSINESS OPPORTUNITIES, OR COMMUNICATIONS ARISING FROM OR RELATED TO THE USE OR INABILITY TO USE THE SOFTWARE.
 
 Nothing in this Agreement excludes liability that cannot legally be excluded under applicable law.
 
-### 10. TERMINATION
+10. TERMINATION
 
 The permissions granted under this Agreement automatically terminate if you materially violate its terms.
 
@@ -126,7 +124,7 @@ Upon termination, you must cease any use of the Software that is no longer autho
 
 Termination does not affect rights or obligations that accrued before termination.
 
-### 11. UPDATES AND MODIFICATIONS
+11. UPDATES AND MODIFICATIONS
 
 The copyright holder may release updates, modifications, improvements, or new versions of the Software.
 
@@ -134,7 +132,7 @@ This Agreement may be updated from time to time. Updated terms will apply as sta
 
 Continued use after an applicable update constitutes acceptance where such acceptance is legally effective.
 
-### 12. PERMISSIONS AND WRITTEN AUTHORIZATION
+12. PERMISSIONS AND WRITTEN AUTHORIZATION
 
 Any permission not expressly granted by this Agreement is reserved.
 
@@ -142,26 +140,26 @@ Requests for additional permissions, including source-code access, redistributio
 
 Written authorization must be obtained before undertaking activities otherwise prohibited by this Agreement.
 
-### 13. GOVERNING LAW AND SEVERABILITY
+13. GOVERNING LAW AND SEVERABILITY
 
 This Agreement shall be interpreted in accordance with applicable laws.
 
 If any provision is found to be invalid or unenforceable, the remaining provisions shall continue in effect to the fullest extent permitted by law.
 
-### 14. ENTIRE AGREEMENT
+14. ENTIRE AGREEMENT
 
 This Agreement constitutes the terms governing the permissions granted for the Software, unless superseded by a separate written agreement signed by the relevant parties.
 
 Failure to enforce any provision shall not constitute a waiver of that provision.
 
-### 15. ALL RIGHTS RESERVED
+15. ALL RIGHTS RESERVED
 
 All rights not expressly granted under this Agreement are reserved by the copyright holder.
 
-**Safe Talk is proprietary software. Unauthorized reproduction, modification, redistribution, or commercial exploitation is prohibited, except where expressly permitted by the copyright holder or applicable law.**
+Safe Talk is proprietary software. Unauthorized reproduction, modification, redistribution, or commercial exploitation is prohibited, except where expressly permitted by the copyright holder or applicable law.
 
 
 
-**END OF LICENSE AGREEMENT**
+END OF LICENSE AGREEMENT
 
 Copyright © 2026 Safe Talk. All Rights Reserved.
