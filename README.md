@@ -15,6 +15,9 @@ It allows users to connect with another person, exchange messages, and make voic
 - **Invitation-Based Connections** – Connect with another person using a private invitation.
 - **Privacy-Focused Design** – Designed to minimize reliance on centralized message storage.
 
+## Screenshots
+![Home Screen](demo.png)
+
 ## Requirements
 
 Before installing Safe Talk, make sure you have:
