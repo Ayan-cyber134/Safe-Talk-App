@@ -16,7 +16,7 @@ It allows users to connect with another person, exchange messages, and make voic
 - **Privacy-Focused Design** – Designed to minimize reliance on centralized message storage.
 
 ## Screenshots
-![Home Screen](demo.png)
+![Home Screen](home.png)
 
 ## Requirements
 
